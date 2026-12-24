@@ -47,7 +47,7 @@ I connect apps, CRMs and AI tools through API integration, data migration and wo
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=web-code-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=web-code-dev&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+<img src="https://raw.githubusercontent.com/web-code-dev/Web-code-dev/output/snake.svg" width="100%" alt="Snake animation over contribution graph" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,35:302b63,70:0ea5e9,100:2dd4bf&height=180&section=footer&text=Let%27s%20Build%20Together&fontSize=32&fontColor=ffffff&fontAlignY=70&animation=twinkling" width="100%" alt="" />
