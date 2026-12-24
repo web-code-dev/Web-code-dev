@@ -14,9 +14,20 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=2DD4BF&center=true&vCenter=true&width=500&lines=About+Me" alt="About Me" /></p>
 
 <p align="center">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="64" alt="" /><br />
 Full-Stack Developer at <b>3LI Global</b>, based in <b>Multan, Pakistan</b>, with ~4 years of professional experience.<br />
 I connect apps, CRMs and AI tools through API integration, data migration and workflow automation.
 </p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=2DD4BF&center=true&vCenter=true&width=500&lines=What+I+Do" alt="What I Do" /></p>
+
+<table align="center">
+<tr>
+<td align="center" width="33%"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="64" alt="" /><h3>Backend &amp; APIs</h3>Node.js and Express services<br />MongoDB and PostgreSQL</td>
+<td align="center" width="33%"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="64" alt="" /><h3>CRM Integration</h3>HubSpot CRM and CMS<br />Zendesk support setup<br />Data migration</td>
+<td align="center" width="33%"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="64" alt="" /><h3>AI &amp; Automation</h3>Vapi AI voice tools<br />n8n and Zapier workflows</td>
+</tr>
+</table>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=2DD4BF&center=true&vCenter=true&width=500&lines=Tech+Stack" alt="Tech Stack" /></p>
 
@@ -31,16 +42,6 @@ I connect apps, CRMs and AI tools through API integration, data migration and wo
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
 <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
 </p>
-
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=2DD4BF&center=true&vCenter=true&width=500&lines=Featured+Projects" alt="Featured Projects" /></p>
-
-<table align="center">
-<tr>
-<td align="center" width="33%"><h3>🧵 Sleeves</h3>E-commerce platform for a clothing brand<br /><br /><code>Express</code> <code>MongoDB</code><br /><sub>In progress</sub></td>
-<td align="center" width="33%"><h3>👕 DOT</h3>3D website for a clothing brand<br /><br /><code>Three.js</code></td>
-<td align="center" width="33%"><h3>♟️ Royal Chess</h3>Mobile-first chess PWA<br /><br /><code>HTML</code> <code>CSS</code> <code>JS</code><br /><sub>In progress</sub></td>
-</tr>
-</table>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=2DD4BF&center=true&vCenter=true&width=500&lines=GitHub+Activity" alt="GitHub Activity" /></p>
 
