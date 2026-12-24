@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Muhammad Abbas, Full-Stack Developer" />
+<img src="./hero.svg" width="100%" alt="Muhammad Abbas, Full-Stack Developer" />
 
 <a href="https://linkedin.com/in/muhammad-abbas-555473316"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:muhammadansari.pk12@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -50,14 +50,7 @@
 </tr>
 </table>
 
-<h2 align="center">🚀 Featured Projects</h2>
 
-<table align="center">
-<tr><th>Project</th><th>Description</th><th>Stack</th></tr>
-<tr><td>🧵 <b>Sleeves</b> <i>(in progress)</i></td><td>E-commerce platform for a clothing brand, with storefront and admin dashboard</td><td>Express, MongoDB, JavaScript</td></tr>
-<tr><td>👕 <b>DOT</b></td><td>3D website for a clothing brand</td><td>Three.js</td></tr>
-<tr><td>♟️ <b>Royal Chess</b> <i>(in progress)</i></td><td>Mobile-first chess PWA</td><td>HTML, CSS, JavaScript</td></tr>
-</table>
 
 <h2 align="center">📊 GitHub Stats</h2>
 
